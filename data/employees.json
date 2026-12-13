@@ -1,0 +1,5 @@
+[
+  {"employee_id": "E001", "name": "Synthetic Employee One", "manager": "M100", "annual_leave_balance": 18, "sick_leave_balance": 30},
+  {"employee_id": "E002", "name": "Synthetic Employee Two", "manager": "M100", "annual_leave_balance": 4, "sick_leave_balance": 28},
+  {"employee_id": "E003", "name": "Synthetic Employee Three", "manager": "M200", "annual_leave_balance": 27, "sick_leave_balance": 30}
+]

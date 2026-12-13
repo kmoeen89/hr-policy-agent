@@ -1,0 +1,32 @@
+[project]
+name = "hr-policy-agent"
+version = "0.1.0"
+description = "Bilingual (Arabic/English) HR agent with deterministic guardrails, human approval and a full audit trail."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Moin" }]
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.40",
+    "qdrant-client>=1.12",
+    "fastembed>=0.4",
+    "langgraph>=0.4",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+hr-agent = "hr_agent.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/hr_agent"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
